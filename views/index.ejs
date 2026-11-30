@@ -1,0 +1,36 @@
+<%- include('partials/header') %>
+
+<section class="directory-hero text-center my-3">
+  <span class="badge text-bg-light text-primary mb-3 px-3 py-2">Online Campus Directory</span>
+  <h1 class="display-5 fw-bold mb-3">Find Your Ideal Study Space</h1>
+  <p class="lead mx-auto mb-4" style="max-width: 650px;">
+    Browse verified campus study areas by noise level, seating capacity, and power outlet availability—or contribute new spots for students.
+  </p>
+  <div class="d-flex justify-content-center gap-3 flex-wrap">
+    <a href="/spots" class="btn btn-light btn-lg fw-semibold px-4">Browse Directory</a>
+    <a href="/spots/new" class="btn btn-outline-light btn-lg px-4">Submit a Spot</a>
+  </div>
+</section>
+
+<section class="row g-4 my-4">
+  <div class="col-md-4">
+    <div class="card spot-card h-100 p-3">
+      <h5 class="fw-bold">Filter by Noise Level</h5>
+      <p class="text-muted mb-0">Quickly switch between silent exam prep zones, quiet reading rooms, and group spaces.</p>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card spot-card h-100 p-3">
+      <h5 class="fw-bold">Practical Amenity Info</h5>
+      <p class="text-muted mb-0">Check building, floor/room details, estimated seating capacity, and outlet availability.</p>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card spot-card h-100 p-3">
+      <h5 class="fw-bold">Community Maintained</h5>
+      <p class="text-muted mb-0">Add new locations, update room details as spaces change, or remove outdated entries.</p>
+    </div>
+  </div>
+</section>
+
+<%- include('partials/footer') %>
